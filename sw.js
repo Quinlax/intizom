@@ -1,5 +1,5 @@
 // Intizom offline worker: the game is one page, so it is kept whole and served from the cache
-const V = 'iz-2098a9cf94';
+const V = 'iz-e15ebbff6e';
 const SHELL = ['./', './index.html', './app.bin', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-180.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))));
